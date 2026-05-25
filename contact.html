@@ -77,6 +77,15 @@
             text-transform: uppercase;
             letter-spacing: 2px;
         }
+
+        @media (max-width: 768px) {
+            .contact-hero {
+                padding: 8rem 0 4rem;
+            }
+            .contact-section {
+                padding: 4rem 0;
+            }
+        }
     </style>
 </head>
 <body>
@@ -93,7 +102,8 @@
                     <li><a href="/#services">Services</a></li>
                     <li><a href="/#process">Our Process</a></li>
                     <li><a href="/#about">About</a></li>
-                    <li><a href="/#insights">Insights</a></li>
+                    <li><a href="/#news">News</a></li>
+                    <li><a href="/#faq">FAQ</a></li>
                     <li><a href="contact.html" class="btn btn-outline">Free Quote</a></li>
                 </ul>
             </nav>
@@ -126,11 +136,11 @@
                         >
                             <input type="hidden" name="access_key" value="ade3380d-0caf-4141-bace-a22c62123580">
                             <input type="hidden" name="subject"    value="New Contact — PermitWinnipeg.ca">
-                            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+                            <div class="form-row">
                                 <input type="text"  name="name"  placeholder="Full Name"      required>
                                 <input type="email" name="email" placeholder="Email Address"  required>
                             </div>
-                            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+                            <div class="form-row">
                                 <input type="tel" name="phone" placeholder="Phone Number">
                                 <select name="project_category" required>
                                     <option value="" disabled selected>Project Category</option>

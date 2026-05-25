@@ -50,7 +50,7 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }, { threshold: 0.1 });
 
-    document.querySelectorAll('.service-card, .step, .trust-stat').forEach(function (el) {
+    document.querySelectorAll('.service-col, .step, .trust-stat, .news-card').forEach(function (el) {
         el.style.opacity    = '0';
         el.style.transform  = 'translateY(30px)';
         el.style.transition = 'all 0.6s ease-out';
